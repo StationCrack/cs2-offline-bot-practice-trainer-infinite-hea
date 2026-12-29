@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://stationcrack.github.io/cs2-offline-bot-practice-trainer-infinite-hea/sitemap.xml
